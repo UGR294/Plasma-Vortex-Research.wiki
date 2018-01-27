@@ -15,9 +15,9 @@ Authored By: Cory Andrew Hofstad
 
 
 I.	Introduction									page 2
-II.	Research Question							page 5
-III.	Methods									page 7
-IV.	Equipment, Reagents & Other Materials				page 12
+II.	Research Question							        page 5
+III.	Methods									        page 7
+IV.	Equipment, Reagents & Other Materials				                page 12
 V.	Timeline									page 16
 VI.	Conclusion									page 18
 VII.	Discussion									page 18
